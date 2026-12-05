@@ -1,6 +1,7 @@
 # Nekolyra
 
 注:此项目也是AI写的，大部分功能可能没想象的这么成熟
+
 带 AI 人格的 QQ 群机器人。装在自己机器上，双击就能跑，数据全在本地。
 
 [![管理台](docs/screenshots/hero.webp)](docs/screenshots/01-概览.webp)
